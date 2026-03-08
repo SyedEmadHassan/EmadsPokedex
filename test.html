@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="test.css" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Audiowide">
+  </head>
+  <body>
+    <img height="100px" src="images\Pokédex_logo.png" alt="POKEDEX">
+    <label for="name">Enter Pokemon Name or ID:</label>
+    <input type="text" id="name" />
+    <button onclick="fetchPokemonData()">Search</button>
+    
+    <div id="container">
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <script src="test.js"></script>
+  </body>
+</html>
