@@ -123,8 +123,8 @@ async function fetchPokemonData() {
     const img = document.createElement("img");
     img.src = pokeData.sprites.front_default;
     img.alt = "Pokemon Image";
-    img.width = 200;
-    img.height = 200;
+    img.width = 175;
+    img.height = 175;
 
     // === Append Everything ===
     container.appendChild(nameEl);
